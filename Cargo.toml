@@ -1,0 +1,9 @@
+[package]
+name = "yew-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# 开发版本的 Yew
+yew = { git = "https://github.com/yewstack/yew/", features = ["csr"] }
+
